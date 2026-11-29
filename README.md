@@ -63,6 +63,17 @@ I'm an Associate Professor of Electronics and Communication Engineering with mor
 
 **Publications:** 210 in total, made up of 45 journal articles, 113 conference papers, 42 book chapters and 9 books · **9 published Indian patent applications**
 
+## 📈 GitHub activity
+
+<div align="center">
+
+<img height="170" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=fahim6285&show_icons=true&bg_color=14532d&title_color=fcd34d&text_color=ffffff&icon_color=fcd34d&border_color=0b3a21"/>
+<img height="170" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fahim6285&layout=compact&bg_color=14532d&title_color=fcd34d&text_color=ffffff&icon_color=fcd34d&border_color=0b3a21"/>
+
+<img alt="Contribution graph" src="https://github-readme-activity-graph.vercel.app/graph?username=fahim6285&bg_color=0b3a21&color=fcd34d&line=b45309&point=ffffff&area=true&hide_border=true"/>
+
+</div>
+
 ## My AI agents
 
 Five open-source agent skills for academic, research and institutional work.
