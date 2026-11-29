@@ -70,7 +70,7 @@ I'm an Associate Professor of Electronics and Communication Engineering with mor
 <img height="170" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=fahim6285&show_icons=true&bg_color=14532d&title_color=fcd34d&text_color=ffffff&icon_color=fcd34d&border_color=0b3a21"/>
 <img height="170" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fahim6285&layout=compact&bg_color=14532d&title_color=fcd34d&text_color=ffffff&icon_color=fcd34d&border_color=0b3a21"/>
 
-<img alt="Contribution graph" src="https://github-readme-activity-graph.vercel.app/graph?username=fahim6285&bg_color=0b3a21&color=fcd34d&line=b45309&point=ffffff&area=true&hide_border=true"/>
+
 
 </div>
 
