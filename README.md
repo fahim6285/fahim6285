@@ -65,9 +65,7 @@ I'm an Associate Professor of Electronics and Communication Engineering with mor
 
 ## 📚 Books
 
-![Books authored](https://img.shields.io/badge/Books%20authored-9-14532d?style=for-the-badge&labelColor=0b3a21&color=14532d)
-
-**9 books:** Springer, CRC Press, Nova Science and Wiley Scrivener (upcoming)
+![9 books](https://img.shields.io/badge/9%20books-Springer%2C%20CRC%20Press%2C%20Nova%20Science%20and%20Wiley%20Scrivener%20%28upcoming%29-14532d?style=for-the-badge&labelColor=0b3a21)
 
 ## 🌍 Open source for learners
 
