@@ -63,6 +63,24 @@ I'm an Associate Professor of Electronics and Communication Engineering with mor
 
 **Publications:** 210 in total, made up of 45 journal articles, 113 conference papers, 42 book chapters and 9 books · **9 published Indian patent applications**
 
+## 📚 Books
+
+Author of books with renowned publishers such as **Springer**, **CRC Press**, **Nova Science** and **Wiley Scrivener** (Wiley Scrivener title upcoming).
+
+| Publisher | Status |
+|---|---|
+| Springer | Published |
+| CRC Press | Published |
+| Nova Science | Published |
+| Wiley Scrivener | Upcoming |
+
+## 🌍 Open source for learners
+
+- [GitHub Made Simple](https://fahim6285.github.io/github-made-simple/): a free beginner-to-moderate guide to Git and GitHub ([PDF](https://github.com/fahim6285/github-made-simple/raw/main/GitHub-Made-Simple.pdf))
+- [Orrery](https://fahim6285.github.io/orrery/): interactive 3D Solar System, stars and galaxy viewer
+- [Earth Atlas](https://fahim6285.github.io/earth-atlas/): interactive 3D globe with borders, rivers, railways, airports and live day and night
+- [All my AI agents in one place](https://github.com/fahim6285/ai-agents)
+
 ## 📈 GitHub activity
 
 <div align="center">
