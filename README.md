@@ -65,14 +65,7 @@ I'm an Associate Professor of Electronics and Communication Engineering with mor
 
 ## 📚 Books
 
-Author of books with renowned publishers such as **Springer**, **CRC Press**, **Nova Science** and **Wiley Scrivener** (Wiley Scrivener title upcoming).
-
-| Publisher | Status |
-|---|---|
-| Springer | Published |
-| CRC Press | Published |
-| Nova Science | Published |
-| Wiley Scrivener | Upcoming |
+![Books authored](https://img.shields.io/badge/Books%20authored-9-14532d?style=for-the-badge&labelColor=0b3a21&color=14532d)
 
 ## 🌍 Open source for learners
 
