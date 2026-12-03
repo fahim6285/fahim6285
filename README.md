@@ -67,6 +67,8 @@ I'm an Associate Professor of Electronics and Communication Engineering with mor
 
 ![Books authored](https://img.shields.io/badge/Books%20authored-9-14532d?style=for-the-badge&labelColor=0b3a21&color=14532d)
 
+**9 books:** Springer, CRC Press, Nova Science and Wiley Scrivener (upcoming)
+
 ## 🌍 Open source for learners
 
 - [GitHub Made Simple](https://fahim6285.github.io/github-made-simple/): a free beginner-to-moderate guide to Git and GitHub ([PDF](https://github.com/fahim6285/github-made-simple/raw/main/GitHub-Made-Simple.pdf))
