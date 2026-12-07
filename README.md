@@ -78,10 +78,9 @@ I'm an Associate Professor of Electronics and Communication Engineering with mor
 
 <div align="center">
 
-<img height="170" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=fahim6285&show_icons=true&bg_color=14532d&title_color=fcd34d&text_color=ffffff&icon_color=fcd34d&border_color=0b3a21"/>
-<img height="170" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fahim6285&layout=compact&bg_color=14532d&title_color=fcd34d&text_color=ffffff&icon_color=fcd34d&border_color=0b3a21"/>
-
-
+<a href="https://github.com/fahim6285?tab=followers"><img alt="" src="https://img.shields.io/github/followers/fahim6285?label=Followers&logo=github&style=for-the-badge&labelColor=0b3a21&color=14532d"/></a>
+<a href="https://github.com/fahim6285?tab=repositories"><img alt="" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Ffahim6285&query=%24.public_repos&label=Public%20repos&logo=github&style=for-the-badge&labelColor=0b3a21&color=14532d"/></a>
+<a href="https://github.com/fahim6285/ai-agents"><img alt="" src="https://img.shields.io/github/last-commit/fahim6285/ai-agents?label=Last%20update&style=for-the-badge&labelColor=0b3a21&color=14532d"/></a>
 
 </div>
 
