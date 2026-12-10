@@ -75,6 +75,7 @@ I'm an Associate Professor of Electronics and Communication Engineering with mor
 - [PridhviDeck](https://fahim6285.github.io/pridhvideck/): interactive 3D Earth globe from space to street level, with satellite imagery, roads, rivers and cities
 - [Plot Layout Studio](https://fahim6285.github.io/plot-layout-studio/): plan plots and multi-floor buildings with rooms, setbacks, Vastu, structure and estimate, offline
 - [Rail Sentinel](https://fahim6285.github.io/rail-sentinel/): railway track safety simulator, Rail Guard and circuit studio
+- [Virtual Circuits Lab](https://fahim6285.github.io/virtual-circuits-lab/): electronics laboratory with 62 guided activities and a free bench
 - [All my AI agents in one place](https://github.com/fahim6285/ai-agents)
 
 ## 📈 GitHub activity
