@@ -72,6 +72,7 @@ I'm an Associate Professor of Electronics and Communication Engineering with mor
 - [GitHub Made Simple](https://fahim6285.github.io/github-made-simple/): a free beginner-to-moderate guide to Git and GitHub ([PDF](https://github.com/fahim6285/github-made-simple/raw/main/GitHub-Made-Simple.pdf))
 - [Orrery](https://fahim6285.github.io/orrery/): interactive 3D Solar System, stars and galaxy viewer
 - [Earth Atlas](https://fahim6285.github.io/earth-atlas/): interactive 3D globe with borders, rivers, railways, airports and live day and night
+- [PridhviDeck](https://fahim6285.github.io/pridhvideck/): interactive 3D Earth globe from space to street level, with satellite imagery, roads, rivers and cities
 - [All my AI agents in one place](https://github.com/fahim6285/ai-agents)
 
 ## 📈 GitHub activity
