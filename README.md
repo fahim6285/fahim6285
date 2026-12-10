@@ -73,6 +73,8 @@ I'm an Associate Professor of Electronics and Communication Engineering with mor
 - [Orrery](https://fahim6285.github.io/orrery/): interactive 3D Solar System, stars and galaxy viewer
 - [Earth Atlas](https://fahim6285.github.io/earth-atlas/): interactive 3D globe with borders, rivers, railways, airports and live day and night
 - [PridhviDeck](https://fahim6285.github.io/pridhvideck/): interactive 3D Earth globe from space to street level, with satellite imagery, roads, rivers and cities
+- [Plot Layout Studio](https://fahim6285.github.io/plot-layout-studio/): plan plots and multi-floor buildings with rooms, setbacks, Vastu, structure and estimate, offline
+- [Rail Sentinel](https://fahim6285.github.io/rail-sentinel/): railway track safety simulator, Rail Guard and circuit studio
 - [All my AI agents in one place](https://github.com/fahim6285/ai-agents)
 
 ## 📈 GitHub activity
