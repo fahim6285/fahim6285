@@ -77,6 +77,7 @@ I'm an Associate Professor of Electronics and Communication Engineering with mor
 - [Rail Sentinel](https://fahim6285.github.io/rail-sentinel/): railway track safety simulator, Rail Guard and circuit studio
 - [Virtual Circuits Lab](https://fahim6285.github.io/virtual-circuits-lab/): electronics laboratory with 62 guided activities and a free bench
 - [Pixelyze](https://fahim6285.github.io/pixelyze/): image analytics workbench with preprocessing, postprocessing, plots and Python export
+- [SimFoLab](https://fahim6285.github.io/simfolab/): numerical computing studio in the browser with matrices, plots, ODEs, signals and control
 - [All my AI agents in one place](https://github.com/fahim6285/ai-agents)
 
 ## 📈 GitHub activity
