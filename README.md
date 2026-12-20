@@ -82,6 +82,7 @@ I'm an Associate Professor of Electronics and Communication Engineering with mor
 - [SimFoLab](https://fahim6285.github.io/simfolab/): numerical computing studio in the browser with matrices, plots, ODEs, signals and control
 - [G+2 RC Frame Viewer](https://fahim6285.github.io/g2-rc-frame-viewer/): 3D reinforced concrete frame with loads, design checks and reinforcement details
 - [SiFloStudio](https://fahim6285.github.io/siflostudio/): VLSI physical design research workbench with synthesis, timing, floorplanning, placement and routing
+- [AnFiLab](https://fahim6285.github.io/anfilab/): antenna and RF calculator with VSWR, Smith chart, matching networks, antenna sizing and link budget
 - [All my AI agents in one place](https://github.com/fahim6285/ai-agents)
 
 ## 📈 GitHub activity
