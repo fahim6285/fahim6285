@@ -65,7 +65,7 @@ I'm an Associate Professor of Electronics and Communication Engineering with mor
 
 ## 📚 Books
 
-![9 books](https://img.shields.io/badge/9%20books-%F0%9F%93%98%20Springer%20%20%C2%B7%20%20%F0%9F%93%97%20CRC%20Press%20%20%C2%B7%20%20%F0%9F%93%99%20Nova%20Science%20%20%C2%B7%20%20%F0%9F%93%95%20Wiley%20Scrivener-14532d?style=for-the-badge&labelColor=0b3a21)
+<img src="publishers.svg" alt="Books published with Springer, CRC Press, Wiley Scrivener and Nova Science" width="720">
 
 **Latest:** [Innovative Paradigms in Oncology](https://www.wiley.com/en-us/shop/general-introductory-computer-science/innovative-paradigms-in-oncology-p-9781394389780), edited with Mudassir Khan, Shaik Karimullah, Surajit Mondal and Paulami Ghosh. Wiley-Scrivener, December 2026, 656 pages, ISBN 978-1-394-38978-0.
 
