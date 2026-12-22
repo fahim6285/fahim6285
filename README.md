@@ -58,7 +58,7 @@ I'm an Associate Professor of Electronics and Communication Engineering with mor
 | Source | Citations | h-index | Also |
 |---|---|---|---|
 | Scopus | 676 | 15 | 160 indexed documents |
-| Google Scholar | 877 | 17 | i10-index 25 |
+| Google Scholar | 942 | 17 | i10-index 25 |
 | Web of Science | 115 | 6 | 44 publications, 22 in Core Collection |
 
 **Publications:** 210 in total, made up of 45 journal articles, 113 conference papers, 42 book chapters and 9 books · **9 published Indian patent applications**
