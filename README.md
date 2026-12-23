@@ -29,7 +29,7 @@
 ![Patents](https://img.shields.io/badge/Patents-9%20Published%20Indian%20Applications-b45309?style=for-the-badge)
 ![IEEE](https://img.shields.io/badge/IEEE-Senior%20Member-00629B?style=for-the-badge&logo=ieee&logoColor=white)
 
-**Funded research (Co-PI):** *Feature Extraction from Medical Images Related to Tuberculosis Bacilli and Study of ADR on Quality of TB Patient Life Undergoing Short Course Observed Treatment.* DST-SERB Early Career Research Award, Govt. of India (sanctioned Aug 2016, grant ECR/2016/000426).
+**Funded research (Co-PI):** *Feature Extraction from Medical Images Related to Tuberculosis Bacilli and Study of ADR on Quality of TB Patient Life Undergoing Short Course Observed Treatment.* DST-SERB Early Career Research Award, Govt. of India (sanctioned Aug 2016, grant ECR/2016/000426, ₹34 lakh).
 
 *ScholarGPS rankings are from the 2024 and 2026 editions.*
 
@@ -60,6 +60,7 @@ I'm an Associate Professor of Electronics and Communication Engineering with mor
 | Scopus | 676 | 15 | 160 indexed documents |
 | Google Scholar | 942 | 17 | i10-index 25 |
 | Web of Science | 127 | 7 | 44 publications, 22 in Core Collection |
+| Vidwan (Crossref) | 576 | 14 | 161 publications: 23 articles, 16 books, 38 chapters, 84 proceedings |
 
 **Publications:** 210 in total, made up of 45 journal articles, 113 conference papers, 42 book chapters and 9 books · **9 published Indian patent applications**
 
