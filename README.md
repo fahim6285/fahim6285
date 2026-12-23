@@ -83,6 +83,7 @@ I'm an Associate Professor of Electronics and Communication Engineering with mor
 - [G+2 RC Frame Viewer](https://fahim6285.github.io/g2-rc-frame-viewer/): 3D reinforced concrete frame with loads, design checks and reinforcement details
 - [SiFloStudio](https://fahim6285.github.io/siflostudio/): VLSI physical design research workbench with synthesis, timing, floorplanning, placement and routing
 - [AnFiLab](https://fahim6285.github.io/anfilab/): antenna and RF calculator with VSWR, Smith chart, matching networks, antenna sizing and link budget
+- [Resume Job-Match Tailor](https://fahim6285.github.io/resume-job-match-tailor/): check a resume against a job post, review safe bullet rewrites and missing skills, and download an ATS-friendly Word or PDF file
 - [All my AI agents in one place](https://github.com/fahim6285/ai-agents)
 
 ## 📈 GitHub activity
