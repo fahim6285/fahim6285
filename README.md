@@ -85,6 +85,11 @@ I'm an Associate Professor of Electronics and Communication Engineering with mor
 - [SiFloStudio](https://fahim6285.github.io/siflostudio/): VLSI physical design research workbench with synthesis, timing, floorplanning, placement and routing
 - [AnFiLab](https://fahim6285.github.io/anfilab/): antenna and RF calculator with VSWR, Smith chart, matching networks, antenna sizing and link budget
 - [Resume Job-Match Tailor](https://fahim6285.github.io/resume-job-match-tailor/): check a resume against a job post, review safe bullet rewrites and missing skills, and download an ATS-friendly Word or PDF file
+- [DSP Workbench Pro](https://fahim6285.github.io/dsp-workbench-pro/): design IIR and FIR filters, explore signals and the Z-plane, and export code in Python, Octave or C
+- [PinCraft](https://fahim6285.github.io/pincraft/): plan microcontroller pinouts for ESP32, Arduino Uno and STM32 Blue Pill with a pin rule checker
+- [ConceptMap](https://fahim6285.github.io/conceptmap/): an electronics formula book with quiz mode and worked substitutions
+- [BenchSim](https://fahim6285.github.io/benchsim/): RC, RLC and op-amp lab bench with oscilloscope and Bode plot
+- [CiteGrid](https://fahim6285.github.io/citegrid/): compare papers in a literature matrix and export LaTeX, CSV or JSON
 - [All my AI agents in one place](https://github.com/fahim6285/ai-agents)
 
 ## 📈 GitHub activity
