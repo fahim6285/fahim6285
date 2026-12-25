@@ -57,10 +57,10 @@ I'm an Associate Professor of Electronics and Communication Engineering with mor
 
 | Source | Citations | h-index | Also |
 |---|---|---|---|
-| Scopus | 676 | 15 | 160 indexed documents |
-| Google Scholar | 942 | 17 | i10-index 25 |
-| Web of Science | 127 | 7 | 44 publications, 22 in Core Collection |
-| Vidwan (Crossref) | 576 | 14 | 161 publications: 23 articles, 16 books, 38 chapters, 84 proceedings |
+| [Scopus](https://www.scopus.com/authid/detail.uri?authorId=36634845000) | 676 | 15 | 160 indexed documents |
+| [Google Scholar](https://scholar.google.co.in/citations?user=B4I1BEEAAAAJ) | 942 | 17 | i10-index 25 |
+| [Web of Science](https://www.webofscience.com/wos/author/record/E-1058-2016) | 127 | 7 | 44 publications, 22 in Core Collection |
+| [Vidwan (Crossref)](https://vidwan.inflibnet.ac.in/profile/156068) | 576 | 14 | 161 publications: 23 articles, 16 books, 38 chapters, 84 proceedings |
 
 **Publications:** 210 in total, made up of 45 journal articles, 113 conference papers, 42 book chapters and 9 books · **9 published Indian patent applications**
 
