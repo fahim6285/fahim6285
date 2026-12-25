@@ -122,6 +122,20 @@ Five open-source agent skills for academic, research and institutional work.
 - Past IEEE Hyderabad Section Young Professionals roles: Vice-Chairman (2019), Treasurer (2017 to 2018)
 - Research Excellence Award, 2023
 
+## Professional memberships
+
+- IEEE (Senior Member)
+- ISTE (Life Member)
+- BMESI, Manipal, India (Life Member)
+- IACSIT, Singapore (Life Member)
+- IAENG (Life Member)
+- EAI, European Alliance for Innovation (Member)
+- Asia-Pacific Chemical, Biological & Environmental Engineering Society, APCBEES (Professional Member)
+- Computer Science Teachers Association, CSTA (Member)
+- International Association of Academic plus Corporate, IAAC (Faculty Member)
+
+Source: [Vidwan profile](https://vidwan.inflibnet.ac.in/profile/156068)
+
 ## Research guidance
 
 Supervising 5 PhD scholars (diabetic retinopathy, smart healthcare, medical image analysis, diagnostic imaging, biomedical signal processing). 20 M.Tech dissertations and 38 B.Tech projects guided.
